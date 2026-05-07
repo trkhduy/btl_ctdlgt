@@ -1,0 +1,3 @@
+CNTT|Cong nghe thong tin|Tran Van Khoa
+TOAN|Khoa Toan|Nguyen Thi Binh
+NN|Khoa Ngoai ngu|Le Van Cuong

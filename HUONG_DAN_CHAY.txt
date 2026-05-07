@@ -1,0 +1,22 @@
+HUONG DAN CHAY CHUONG TRINH
+
+1. Cach chay bang Dev-C++
+- Mo Dev-C++.
+- Mo file quan_ly_luong_giao_vien.dev hoac mo truc tiep file main.c.
+- Bam Compile & Run.
+- De cac file khoa.txt, giaovien.txt, bangluong.txt cung thu muc voi file .exe khi chay.
+
+2. Cach bien dich bang MinGW/GCC neu co
+gcc main.c -o quan_ly_luong_giao_vien.exe
+quan_ly_luong_giao_vien.exe
+
+3. Du lieu mau
+- khoa.txt: danh sach khoa phong.
+- giaovien.txt: danh sach giao vien.
+- bangluong.txt: danh sach bang luong.
+
+4. Luu y
+- Menu chuong trinh viet khong dau de tranh loi font tren console Windows.
+- Thang/nam nhap dung dang MM/YYYY, vi du 05/2026.
+- Ma khoa, ma giao vien, ma bang luong khong duoc trung.
+- Neu Dev-C++ tao file .exe trong thu muc khac, hay copy 3 file .txt vao thu muc chua file .exe.

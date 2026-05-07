@@ -1,0 +1,7 @@
+GV001|Nguyen Van An|CNTT|Giang vien|Thac si|3.00|800000
+GV002|Tran Thi Bich|CNTT|Truong bo mon|Tien si|4.20|1500000
+GV003|Le Quang Huy|TOAN|Giang vien|Thac si|3.33|700000
+GV004|Pham Minh Chau|TOAN|Pho khoa|Tien si|4.40|2000000
+GV005|Hoang Thu Ha|NN|Giang vien|Cu nhan|2.67|500000
+GV006|Do Manh Tuan|NN|Truong khoa|Tien si|4.74|2500000
+GV007|Bui Thanh Son|CNTT|Tro giang|Cu nhan|2.34|300000
